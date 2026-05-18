@@ -110,7 +110,7 @@
     "moment-timezone": "^0.5.14",
     "ms": "^2.1.1",
     "multikey-hash": "^1.0.4",
-    "multiparty": "^4.2.2",
+    "multiparty": "^4.3.0",
     "ndjson": "^2.0.0",
     "openpgp": "^5.0.0",
     "partial-stream": "0.0.0",
